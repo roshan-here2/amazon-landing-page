@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amazon.com</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar" id="navbar">
+
+        <div class="logo">amazon</div>
+
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Search products...">
+            <button onclick="searchProducts()">Search</button>
+        </div>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#">Home</a>
+            <a href="#">Deals</a>
+            <a href="#">Products</a>
+            <a href="#">Orders</a>
+            <a href="#">Account</a>
+        </div>
+
+        <div class="mobile-menu" id="menuBtn">
+            ☰
+        </div>
+
+    </nav>
+
+    <section class="hero">
+
+        <div class="slides" id="slides">
+
+            <div class="slide slide1">
+                <div class="hero-content">
+                    <h1>Latest Smart Gadgets</h1>
+                    <p>Explore premium electronics with unbeatable offers.</p>
+                    <button>Shop Now</button>
+                </div>
+            </div>
+
+            <div class="slide slide2">
+                <div class="hero-content">
+                    <h1>Fashion Collection</h1>
+                    <p>Upgrade your wardrobe with trending styles.</p>
+                    <button>Explore</button>
+                </div>
+            </div>
+
+            <div class="slide slide3">
+                <div class="hero-content">
+                    <h1>Audio Experience</h1>
+                    <p>Premium sound systems and headphones.</p>
+                    <button>Buy Today</button>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <h2 class="section-title">Top Products</h2>
+
+    <section class="products">
+
+        <div class="card product-card">
+            <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?q=80&w=1200">
+            <div class="card-content">
+                <h3>Smart Watch</h3>
+                <div class="price">$199.99</div>
+                <button class="cart-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card product-card">
+            <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?q=80&w=1200">
+            <div class="card-content">
+                <h3>Gaming Headphones</h3>
+                <div class="price">$149.99</div>
+                <button class="cart-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card product-card">
+            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?q=80&w=1200">
+            <div class="card-content">
+                <h3>MacBook Laptop</h3>
+                <div class="price">$1299.99</div>
+                <button class="cart-btn">Add to Cart</button>
+            </div>
+        </div>
+
+    </section>
+
+    <h2 class="section-title">Popular Products</h2>
+
+    <section class="products">
+
+        <div class="card product-card">
+            <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=1200">
+            <div class="card-content">
+                <h3>Casual T-Shirt</h3>
+                <div class="price">$39.99</div>
+                <button class="cart-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card product-card">
+            <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?q=80&w=1200">
+            <div class="card-content">
+                <h3>Wireless Speaker</h3>
+                <div class="price">$89.99</div>
+                <button class="cart-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card product-card">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=1200">
+            <div class="card-content">
+                <h3>Premium Headphones</h3>
+                <div class="price">$249.99</div>
+                <button class="cart-btn">Add to Cart</button>
+            </div>
+        </div>
+
+    </section>
+
+    <h2 class="section-title">Trending Products</h2>
+
+    <section class="products">
+
+        <div class="card product-card">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200">
+            <div class="card-content">
+                <h3>Running Sneakers</h3>
+                <div class="price">$89.99</div>
+                <button class="cart-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card product-card">
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1200">
+            <div class="card-content">
+                <h3>Smartphone Pro</h3>
+                <div class="price">$799.99</div>
+                <button class="cart-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card product-card">
+            <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?q=80&w=1200">
+            <div class="card-content">
+                <h3>DSLR Camera</h3>
+                <div class="price">$999.99</div>
+                <button class="cart-btn">Add to Cart</button>
+            </div>
+        </div>
+
+    </section>
+
+    <h2 class="section-title">Beauty Products</h2>
+
+    <section class="products">
+
+        <div class="card product-card">
+            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=1200">
+
+            <div class="card-content">
+                <h3>Luxury Makeup Kit</h3>
+                <div class="price">$79.99</div>
+                <button class="cart-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card product-card">
+            <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=1200">
+
+            <div class="card-content">
+                <h3>Skin Care Set</h3>
+                <div class="price">$59.99</div>
+                <button class="cart-btn">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="card product-card">
+            <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=1200">
+
+            <div class="card-content">
+                <h3>Perfume Collection</h3>
+                <div class="price">$129.99</div>
+                <button class="cart-btn">Add to Cart</button>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+
+        <div class="back-top">
+            <a href="#">Back to top</a>
+        </div>
+
+        <div class="footer-links">
+
+            <div class="footer-column">
+                <h3>Get to Know Us</h3>
+                <a href="#">Careers</a>
+                <a href="#">Blog</a>
+                <a href="#">About Amazon</a>
+                <a href="#">Investor Relations</a>
+                <a href="#">Amazon Devices</a>
+                <a href="#">Amazon Science</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Make Money with Us</h3>
+                <a href="#">Sell products on Amazon</a>
+                <a href="#">Sell on Amazon Business</a>
+                <a href="#">Sell apps on Amazon</a>
+                <a href="#">Become an Affiliate</a>
+                <a href="#">Advertise Your Products</a>
+                <a href="#">Self-Publish with Us</a>
+                <a href="#">Host an Amazon Hub</a>
+                <a href="#">See More Make Money with Us</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Amazon Payment Products</h3>
+                <a href="#">Amazon Business Card</a>
+                <a href="#">Shop with Points</a>
+                <a href="#">Reload Your Balance</a>
+                <a href="#">Amazon Currency Converter</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Let Us Help You</h3>
+                <a href="#">Amazon and COVID-19</a>
+                <a href="#">Your Account</a>
+                <a href="#">Your Orders</a>
+                <a href="#">Shipping Rates & Policies</a>
+                <a href="#">Returns & Replacements</a>
+                <a href="#">Manage Your Content and Devices</a>
+                <a href="#">Help</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <div class="footer-logo">
+                amazon
+            </div>
+
+            <div class="footer-options">
+
+                <button>🌐 English</button>
+
+                <button>PKR Pakistani Rupee</button>
+
+                <button>🇺🇸 United States</button>
+
+            </div>
+
+        </div>
+
+        <p>© 2026 ShopSphere. All rights reserved.</p>
+    </footer>
+
+    <div id="popup" class="popup">
+        Cart Added Successfully ✅
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
